@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="390" viewBox="0 0 1120 390" role="img" aria-labelledby="title description">
+  <title id="title">RSA：公開鍵を配り、秘密鍵を手元に残す</title>
+  <desc id="description">受信者が秘密の素数5と11から鍵を作り、公開鍵55と3を送信者に配る。送信者は公開鍵でメッセージ2を暗号文8に変換して送り、受信者は秘密指数7で元の2に復号する。通信路を流れるのは暗号文で、秘密の素数や秘密指数は送らない。南京錠と鍵は役割のたとえであり、数値は安全性のない学習用の例。</desc>
+  <defs>
+    <marker id="public-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 12 6 L 0 12 Z" fill="#2563eb"/>
+    </marker>
+    <marker id="message-arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 12 6 L 0 12 Z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="1120" height="390" fill="#ffffff"/>
+  <g font-family="sans-serif" fill="#17243b">
+    <rect x="785" y="12" width="310" height="96" rx="12" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+    <text x="805" y="42" font-size="23" font-weight="700" fill="#166534">受信者が鍵を作る</text>
+    <text x="805" y="69" font-size="19">秘密の素数：p = 5, q = 11</text>
+    <text x="805" y="96" font-size="19">公開：(55, 3) ／ 秘密：d = 7</text>
+    <path d="M 785 66 H 175 V 126" fill="none" stroke="#2563eb" stroke-width="3" marker-end="url(#public-arrow)"/>
+    <text x="365" y="45" font-size="23" font-weight="700" fill="#1d4ed8">① 公開鍵を配る</text>
+    <text x="365" y="94" font-size="18" fill="#475569">南京錠を渡すイメージ（秘密鍵は渡さない）</text>
+    <path d="M 940 108 V 126" stroke="#16a34a" stroke-width="3" marker-end="url(#message-arrow)"/>
+
+    <rect x="25" y="132" width="300" height="194" rx="14" fill="#eff6ff" stroke="#93c5fd" stroke-width="2"/>
+    <text x="45" y="164" font-size="24" font-weight="700" fill="#1d4ed8">送信者</text>
+    <path d="M 55 203 V 191 A 15 15 0 0 1 85 191 V 203" fill="none" stroke="#2563eb" stroke-width="5"/>
+    <rect x="48" y="203" width="44" height="34" rx="5" fill="#2563eb"/>
+    <circle cx="70" cy="216" r="4" fill="#ffffff"/>
+    <path d="M 70 217 V 226" stroke="#ffffff" stroke-width="3"/>
+    <text x="110" y="207" font-size="22" font-weight="700">② 公開鍵で暗号化</text>
+    <text x="110" y="233" font-size="19">(n, e) = (55, 3)</text>
+    <text x="45" y="273" font-size="28" font-weight="700">平文 2 → 暗号文 8</text>
+    <text x="45" y="308" font-size="20">3乗して、55で割った余り</text>
+
+    <path d="M 325 229 H 405" stroke="#475569" stroke-width="3" marker-end="url(#message-arrow)"/>
+    <text x="365" y="207" text-anchor="middle" font-size="18" fill="#475569">送る</text>
+    <rect x="410" y="183" width="260" height="102" rx="12" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+    <text x="540" y="214" text-anchor="middle" font-size="20" fill="#475569">公開の通信路</text>
+    <text x="540" y="255" text-anchor="middle" font-size="30" font-weight="700">暗号文 c = 8</text>
+    <path d="M 670 229 H 785" stroke="#475569" stroke-width="3" marker-end="url(#message-arrow)"/>
+
+    <rect x="795" y="132" width="300" height="194" rx="14" fill="#f0fdf4" stroke="#86efac" stroke-width="2"/>
+    <text x="815" y="164" font-size="24" font-weight="700" fill="#166534">受信者</text>
+    <circle cx="838" cy="202" r="13" fill="none" stroke="#16a34a" stroke-width="5"/>
+    <path d="M 848 212 L 871 235 M 860 224 L 868 216 M 866 230 L 874 222" fill="none" stroke="#16a34a" stroke-width="5"/>
+    <text x="885" y="207" font-size="22" font-weight="700">③ 秘密鍵で復号</text>
+    <text x="885" y="233" font-size="19">秘密指数 d = 7</text>
+    <text x="815" y="273" font-size="28" font-weight="700">暗号文 8 → 平文 2</text>
+    <text x="815" y="308" font-size="20">7乗して、55で割った余り</text>
+
+    <text x="560" y="365" text-anchor="middle" font-size="23" font-weight="700" fill="#334155">公開鍵は配る。暗号文は送る。秘密の p, q, d は受信者の手元に置く。</text>
+  </g>
+</svg>
