@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-labelledby="title description">
+  <title id="title">リーマン予想と複素平面</title>
+  <desc id="description">横軸は実部、縦軸は虚部。実部0と1の間の臨界帯を薄青で示し、その中央の実部1/2の臨界線を青で示す。青い点は、RHが主張する非自明な零点の配置を表す模式図で、虚部の値や間隔は実際の値ではない。</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="600" rx="16" fill="#ffffff"/>
+  <g font-family="sans-serif" fill="#0f172a">
+    <text x="40" y="42" font-size="26" font-weight="700">RH：非自明な零点は、すべて中央の直線上にある</text>
+
+    <rect x="300" y="105" width="340" height="385" fill="#eff6ff"/>
+    <path d="M 640 105 V 490" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+    <text x="470" y="88" text-anchor="middle" font-size="19" fill="#475569">臨界帯：0 &lt; Re(s) &lt; 1</text>
+
+    <path d="M 90 300 H 930" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M 300 500 V 105" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="920" y="338" text-anchor="end" font-size="20">実部 Re(s)</text>
+    <text x="278" y="124" text-anchor="end" font-size="20">虚部 Im(s)</text>
+    <text x="278" y="150" text-anchor="end" font-size="17" fill="#64748b">s = σ + it</text>
+
+    <path d="M 470 105 V 490" stroke="#2563eb" stroke-width="4"/>
+    <path d="M 640 294 V 306" stroke="#334155" stroke-width="2"/>
+    <text x="283" y="328" font-size="18">0</text>
+    <rect x="446" y="308" width="48" height="26" rx="4" fill="#ffffff"/>
+    <text x="470" y="328" text-anchor="middle" font-size="18" fill="#1d4ed8">1/2</text>
+    <text x="640" y="328" text-anchor="middle" font-size="18">1</text>
+    <text x="470" y="519" text-anchor="middle" font-size="20" font-weight="700" fill="#1d4ed8">臨界線：Re(s) = 1/2</text>
+
+    <g fill="#2563eb" stroke="#ffffff" stroke-width="2">
+      <circle cx="470" cy="145" r="7"/>
+      <circle cx="470" cy="195" r="7"/>
+      <circle cx="470" cy="240" r="7"/>
+      <circle cx="470" cy="360" r="7"/>
+      <circle cx="470" cy="405" r="7"/>
+      <circle cx="470" cy="455" r="7"/>
+    </g>
+    <path d="M 480 195 H 690" stroke="#2563eb" stroke-width="2"/>
+    <rect x="690" y="135" width="275" height="140" rx="12" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text x="710" y="168" font-size="20" font-weight="700" fill="#1d4ed8">青い点：非自明な零点</text>
+    <text x="710" y="202" font-size="22">ρ = 1/2 + iγ</text>
+    <text x="710" y="233" font-size="18">RHが制約するのは実部。</text>
+    <text x="710" y="258" font-size="18">虚部 γ の値は指定しない。</text>
+
+    <text x="40" y="558" font-size="17" fill="#475569">模式図：RHが主張する配置を表示。点の虚部・間隔は実際の値や縮尺を表していない。</text>
+    <text x="40" y="583" font-size="17" fill="#475569">自明な零点（−2, −4, …）は図の範囲外。有限個の点の確認は、RHの証明ではない。</text>
+  </g>
+</svg>
