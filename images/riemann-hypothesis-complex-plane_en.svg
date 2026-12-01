@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-labelledby="title description" xml:lang="en">
+  <title id="title">The Riemann hypothesis in the complex plane</title>
+  <desc id="description">The horizontal axis is the real part and the vertical axis is the imaginary part. The critical strip lies between real parts 0 and 1. Its central line, with real part 1/2, is blue. Blue dots illustrate the nontrivial zeros as asserted by RH. Heights and spacing are schematic, not numerical data.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M 0 0 L 10 5 L 0 10 Z" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="600" rx="16" fill="#ffffff"/>
+  <g font-family="Arial, Helvetica, sans-serif" fill="#0f172a">
+    <text x="40" y="42" font-size="26" font-weight="700">RH: all nontrivial zeros lie on the central line</text>
+    <rect x="300" y="105" width="340" height="385" fill="#eff6ff"/>
+    <path d="M 640 105 V 490" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 6"/>
+    <text x="470" y="88" text-anchor="middle" font-size="19" fill="#475569">Critical strip: 0 &lt; Re(s) &lt; 1</text>
+    <path d="M 90 300 H 930" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M 300 500 V 105" stroke="#334155" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="920" y="338" text-anchor="end" font-size="20">Real part Re(s)</text>
+    <text x="278" y="124" text-anchor="end" font-size="20">Imaginary part Im(s)</text>
+    <text x="278" y="150" text-anchor="end" font-size="17" fill="#64748b">s = &#963; + it</text>
+    <path d="M 470 105 V 490" stroke="#2563eb" stroke-width="4"/>
+    <path d="M 640 294 V 306" stroke="#334155" stroke-width="2"/>
+    <text x="283" y="328" font-size="18">0</text>
+    <rect x="446" y="308" width="48" height="26" rx="4" fill="#ffffff"/>
+    <text x="470" y="328" text-anchor="middle" font-size="18" fill="#1d4ed8">1/2</text>
+    <text x="640" y="328" text-anchor="middle" font-size="18">1</text>
+    <text x="470" y="519" text-anchor="middle" font-size="20" font-weight="700" fill="#1d4ed8">Critical line: Re(s) = 1/2</text>
+    <g fill="#2563eb" stroke="#ffffff" stroke-width="2">
+      <circle cx="470" cy="145" r="7"/>
+      <circle cx="470" cy="195" r="7"/>
+      <circle cx="470" cy="240" r="7"/>
+      <circle cx="470" cy="360" r="7"/>
+      <circle cx="470" cy="405" r="7"/>
+      <circle cx="470" cy="455" r="7"/>
+    </g>
+    <path d="M 480 195 H 690" stroke="#2563eb" stroke-width="2"/>
+    <rect x="690" y="135" width="275" height="140" rx="12" fill="#eff6ff" stroke="#bfdbfe"/>
+    <text x="710" y="168" font-size="20" font-weight="700" fill="#1d4ed8">Dots: nontrivial zeros</text>
+    <text x="710" y="202" font-size="22">&#961; = 1/2 + i&#947;</text>
+    <text x="710" y="233" font-size="18">RH fixes the real part,</text>
+    <text x="710" y="258" font-size="18">not the values of &#947;.</text>
+    <text x="40" y="558" font-size="17" fill="#475569">Schematic: the configuration asserted by RH. Heights and spacing are not actual values or to scale.</text>
+    <text x="40" y="583" font-size="17" fill="#475569">Trivial zeros (-2, -4, ...) are outside this view. Checking finitely many zeros does not prove RH.</text>
+  </g>
+</svg>
